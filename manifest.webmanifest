@@ -1,0 +1,15 @@
+{
+  "name": "البرمجة الكائنية في C++ — OOP",
+  "short_name": "OOP C++",
+  "description": "11 محاضرة، بنك امتحانات، وضع امتحان، ومراجعة ذكية — يعمل بلا إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e6",
+  "theme_color": "#0f5c58",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
